@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="rootNexa – Nexa Systems. Bots, dashboards and game servers.">
+  <defs>
+    <clipPath id="rund">
+      <rect width="1280" height="320" rx="24"/>
+    </clipPath>
+    <pattern id="raster" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#2A2A31" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="blende" cx="0.78" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="rasterMaske">
+      <rect width="1280" height="320" fill="url(#blende)"/>
+    </mask>
+    <radialGradient id="schein" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E0001A" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#E0001A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#rund)">
+    <rect width="1280" height="320" fill="#0B0B0D"/>
+    <rect width="1280" height="320" fill="url(#raster)" mask="url(#rasterMaske)" opacity="0.75"/>
+    <circle cx="1060" cy="160" r="330" fill="url(#schein)"/>
+
+    <!-- Logo -->
+    <g transform="translate(964 64) scale(3)">
+      <rect width="64" height="64" rx="14" fill="#141417" stroke="#2A2A31" stroke-width="0.5"/>
+      <path d="M16 52 V12 L48 52 V12" fill="none" stroke="#E0001A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Text -->
+    <g font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+      <rect x="80" y="84" width="36" height="4" rx="2" fill="#E0001A"/>
+      <text x="130" y="93" font-size="18" font-weight="600" letter-spacing="5" fill="#B9B9C2">NEXA SYSTEMS</text>
+      <text x="76" y="190" font-size="92" font-weight="800" letter-spacing="-3" fill="#F5F5F7">root<tspan fill="#FF3B4E">Nexa</tspan></text>
+      <text x="80" y="240" font-size="24" font-weight="400" fill="#B9B9C2">Bots, dashboards and game servers.</text>
+    </g>
+
+    <rect x="0" y="316" width="1280" height="4" fill="#E0001A"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="23.5" fill="none" stroke="#2A2A31"/>
+</svg>
