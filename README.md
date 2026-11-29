@@ -1,67 +1,72 @@
 <!--
-  Profil-README für das Repo rootNexa/rootNexa.
-  Diese Datei und banner.svg gehören in das Haupt-Verzeichnis vom Repo.
+  Profile README for the repository rootNexa/rootNexa.
+  This file and banner.svg belong in the root folder of that repository.
 -->
 
 <p align="center">
   <img src="./banner.svg" alt="rootNexa – Nexa Systems" width="100%">
 </p>
 
-<p align="center"><b>Building bots, dashboards and game servers.</b></p>
+<p align="center">
+  <b>Full-stack developer building community platforms, bots and game infrastructure.</b>
+</p>
 
 <p align="center">
   <a href="https://rootnexa.github.io/">Portfolio</a> ·
-  <a href="https://status.nexasystems.me">Status-Seite</a>
+  <a href="https://status.nexasystems.me">Status page</a>
 </p>
 
-## Hallo, ich bin rootNexa
+## About
 
-Ich bin Entwickler.
-Meine Projekte laufen unter dem Namen **Nexa Systems**.
+I am rootNexa. My projects run under the name **Nexa Systems**.
+I design, build and run them end to end: from the first line of code to the server they run on.
 
-- Ich baue Discord-Bots und Web-Dashboards.
-- Ich betreibe eigene Minecraft-Server.
-- Ich schreibe eigene Plugins und Mods dafür.
-- Ich arbeite an einem Roleplay-Spiel auf Roblox.
+## What I do
 
-## Tech-Stack
+- **Web apps and dashboards** – web dashboards with Discord sign-in (OAuth2), forms, exams and duty tracking.
+- **Discord bots and automation** – several bots from one shared codebase, with a searchable audit log.
+- **Backend, APIs and databases** – HTTP services with Fastify on Node.js, data in SQLite with full-text search.
+- **Game servers, plugins and mods** – four Minecraft servers on Paper and Fabric, custom Java plugins and a custom mod.
+- **Roblox game development** – a roleplay game written in Luau, currently in development.
+- **Infrastructure and operations** – self-hosted on Debian behind Caddy, systemd services, one-command deployment, my own status monitoring.
+
+## Tech stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,vite,sqlite,java,lua,py,electron,linux,debian,git&perline=12" alt="TypeScript, JavaScript, Node.js, Vite, SQLite, Java, Lua, Python, Electron, Linux, Debian, Git">
 </p>
 
-Dazu kommen: Fastify, Caddy, systemd, Paper, Fabric und Luau (Roblox).
+Also in use: Fastify, Caddy, systemd, Paper, Fabric and Luau (Roblox).
 
-## Projekte
+## Featured projects
 
-| Projekt | Was ist das? | Technik | Link |
+| Project | What it is | Stack | Link |
 | --- | --- | --- | --- |
-| **Nexa Systems** | Discord-Bots, Web-Dashboard mit Audit-Log und ein MDT/CAD für Roleplay-Communities. Ein MDT/CAD ist ein Leitstellen- und Akten-System. | TypeScript, Node.js, Fastify, Vite, SQLite | [Dashboard](https://dashboard.nexasystems.me) · [MDT](https://mdt.nexasystems.me) |
-| **Nexa Nations** | Minecraft-Server auf einer echten Erdkarte (Maßstab 1:500). Du kannst Länder gründen. Mods brauchst du nicht. | Paper, Java, eigene Plugins | [mc.nexasystems.me](https://mc.nexasystems.me) |
-| **Nexa SMP** | Survival-Server für jeden Client. | Minecraft | [smp.nexasystems.me](https://smp.nexasystems.me) |
-| **MCM** | Survival-Server mit Mods. Eigene Mod für Geld, Shop und Panel. Das Modpack installiert sich von selbst. | Fabric, Java | [mcm.nexasystems.me](https://mcm.nexasystems.me) |
-| **Nexa OneLife** | Hardcore-Server mit Lobby und eigenem Plugin. | Paper, Java | – |
-| **Nexa Client** | Eigenes Client-Paket für Fabric. Dazu ein eigener Launcher. | Fabric, Electron | [client.nexasystems.me](https://client.nexasystems.me) |
-| **Code-Akademie** | Ein Lernspiel. Es bringt dir Programmieren bei. Mit Konten. | – | [akademie.nexasystems.me](https://akademie.nexasystems.me) |
-| **LCRP** | Roleplay-Spiel auf Roblox. Noch in Entwicklung. | Luau | – |
-| **Nexa Status** | Status-Seite. Ein Checker prüft jeden Dienst einmal pro Minute. | Python | [status.nexasystems.me](https://status.nexasystems.me) |
-| **Nexa Control** | Plugin für Stream-Dock-Geräte: Discord, Spotify, Fenster wechseln, Info-Tafel. | Node.js | – |
+| **Nexa Systems** | One codebase that runs several Discord bots, a web dashboard and an MDT/CAD (a dispatch and records system) for roleplay communities. Discord sign-in, audit log with full-text search, duty tracking, forms and exams. | TypeScript, Node.js, Fastify, Vite, SQLite | [Dashboard](https://dashboard.nexasystems.me) · [MDT](https://mdt.nexasystems.me) |
+| **Nexa Nations** | Minecraft server on a real-Earth map at scale 1:500 where players found nations. Natural hazards instead of monsters. No client mods needed. | Paper, Java, custom plugins | [mc.nexasystems.me](https://mc.nexasystems.me) |
+| **Minecraft network** | Four servers, each with its own website and live map: Nexa Nations, Nexa SMP, MCM (modded Fabric with a custom mod for economy, shop and admin panel, plus a self-installing modpack) and Nexa OneLife (hardcore with lobby and custom plugin). | Java, Paper, Fabric | [SMP](https://smp.nexasystems.me) · [MCM](https://mcm.nexasystems.me) |
+| **Nexa Status** | Status page. A Python checker tests every service once a minute, keeps 90 days of history and incidents, and shows uptime per service. | Python | [status.nexasystems.me](https://status.nexasystems.me) |
+| **Nexa Client** | Custom Fabric client pack with its own Electron launcher. | Fabric, Electron | [client.nexasystems.me](https://client.nexasystems.me) |
+| **Nexa Control** | Plugin for Stream Dock devices: Discord, Spotify, window switching and an info display. | Node.js | – |
+| **Nexa Profile** | Discord Rich Presence app with a local API and tray icon. | Node.js | – |
+| **Code-Akademie** | Browser learning game that teaches programming, with accounts. | – | [akademie.nexasystems.me](https://akademie.nexasystems.me) |
+| **LCRP** | Roleplay game on Roblox. In development. | Luau | – |
 
-## GitHub in Zahlen
+## GitHub stats
 
 <!--
-  Hinweis: Diese Karten kommen von dem kostenlosen Dienst "github-readme-stats".
-  Der Dienst ist manchmal überlastet (Rate-Limit). Dann fehlen die Bilder kurz.
-  Das ist kein Fehler in dieser Datei. Die Zahlen sind echt und kommen direkt von GitHub.
-  Wenn es dich stört: Lösche diesen Abschnitt einfach.
+  Note: these cards come from the free service "github-readme-stats".
+  The service is sometimes rate limited. The images can then be missing for a while.
+  That is not an error in this file. The numbers are real and come straight from GitHub.
+  If it bothers you, simply delete this section.
 -->
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rootNexa&show_icons=true&theme=dark&title_color=e0001a&icon_color=ff3b4e&text_color=f5f5f7&bg_color=0b0b0d&border_color=2a2a31&locale=de" alt="GitHub-Statistik von rootNexa">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rootNexa&layout=compact&theme=dark&title_color=e0001a&text_color=f5f5f7&bg_color=0b0b0d&border_color=2a2a31&locale=de" alt="Meist genutzte Sprachen von rootNexa">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rootNexa&show_icons=true&theme=dark&title_color=e0001a&icon_color=ff3b4e&text_color=f5f5f7&bg_color=0b0b0d&border_color=2a2a31" alt="GitHub stats of rootNexa">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rootNexa&layout=compact&theme=dark&title_color=e0001a&text_color=f5f5f7&bg_color=0b0b0d&border_color=2a2a31" alt="Most used languages of rootNexa">
 </p>
 
-## Mehr
+## Links
 
 - Portfolio: <https://rootnexa.github.io/>
-- Status aller Dienste: <https://status.nexasystems.me>
+- Status of all services: <https://status.nexasystems.me>
