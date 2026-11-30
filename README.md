@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <b>Full-stack developer building community platforms, bots and game infrastructure.</b>
+  <b>Full-stack developer building bots, dashboards, internal tools and the servers they run on.</b>
 </p>
 
 <p align="center">
@@ -23,12 +23,12 @@ I design, build and run them end to end: from the first line of code to the serv
 
 ## What I do
 
-- **Web apps and dashboards** – web dashboards with Discord sign-in (OAuth2), forms, exams and duty tracking.
-- **Discord bots and automation** – several bots from one shared codebase, with a searchable audit log.
+- **Web apps and dashboards** – web dashboards with Discord sign-in (OAuth2), forms with review, statistics and a searchable audit log.
+- **Internal tools for teams** – an MDT/CAD in production (dispatch board, records and reports), staff directory, shift tracking, forms and exams. The same building blocks fit companies, support teams and communities.
+- **Discord bots and automation** – several bots from one shared codebase, ticket systems with forms, moderation and a searchable audit log.
 - **Backend, APIs and databases** – HTTP services with Fastify on Node.js, data in SQLite with full-text search.
-- **Game servers, plugins and mods** – four Minecraft servers on Paper and Fabric, custom Java plugins and a custom mod.
-- **Roblox game development** – a roleplay game written in Luau, currently in development.
 - **Infrastructure and operations** – self-hosted on Debian behind Caddy, systemd services, one-command deployment, my own status monitoring.
+- **Game servers and game development** – four Minecraft servers on Paper and Fabric with custom plugins and a custom mod, and a Roblox roleplay game in Luau (in development).
 
 ## Tech stack
 
@@ -42,7 +42,7 @@ Also in use: Fastify, Caddy, systemd, Paper, Fabric and Luau (Roblox).
 
 | Project | What it is | Stack | Link |
 | --- | --- | --- | --- |
-| **Nexa Systems** | One codebase that runs several Discord bots, a web dashboard and an MDT/CAD (a dispatch and records system) for roleplay communities. Discord sign-in, audit log with full-text search, duty tracking, forms and exams. | TypeScript, Node.js, Fastify, Vite, SQLite | [Dashboard](https://dashboard.nexasystems.me) · [MDT](https://mdt.nexasystems.me) |
+| **Nexa Systems** | One codebase that runs several Discord bots, a web dashboard and an MDT/CAD (a dispatch and records system for teams). Discord sign-in, audit log with full-text search, duty tracking, forms and exams. | TypeScript, Node.js, Fastify, Vite, SQLite | [Dashboard](https://dashboard.nexasystems.me) · [MDT](https://mdt.nexasystems.me) |
 | **Nexa Nations** | Minecraft server on a real-Earth map at scale 1:500 where players found nations. Natural hazards instead of monsters. No client mods needed. | Paper, Java, custom plugins | [mc.nexasystems.me](https://mc.nexasystems.me) |
 | **Minecraft network** | Four servers with their own websites and live maps: Nexa Nations, Nexa SMP, MCM (modded Fabric with a custom mod for economy, shop and admin panel, plus a self-installing modpack) and Nexa OneLife (hardcore with lobby and custom plugin). | Java, Paper, Fabric | [SMP](https://smp.nexasystems.me) · [MCM](https://mcm.nexasystems.me) |
 | **Nexa Status** | Status page. A Python checker tests every service once a minute, keeps 90 days of history and incidents, and shows uptime per service. | Python | [status.nexasystems.me](https://status.nexasystems.me) |

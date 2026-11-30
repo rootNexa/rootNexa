@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="rootNexa – Nexa Systems. Full-stack developer. Community platforms, bots and game infrastructure.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="rootNexa – Nexa Systems. Full-stack developer. Bots, dashboards, internal tools and hosting.">
   <defs>
     <clipPath id="rund">
       <rect width="1280" height="320" rx="24"/>
@@ -35,7 +35,7 @@
       <rect x="80" y="84" width="36" height="4" rx="2" fill="#E0001A"/>
       <text x="130" y="93" font-size="18" font-weight="600" letter-spacing="5" fill="#B9B9C2">NEXA SYSTEMS</text>
       <text x="76" y="190" font-size="92" font-weight="800" letter-spacing="-3" fill="#F5F5F7">root<tspan fill="#FF3B4E">Nexa</tspan></text>
-      <text x="80" y="240" font-size="24" font-weight="400" fill="#B9B9C2">Full-stack developer. Community platforms, bots and game infrastructure.</text>
+      <text x="80" y="240" font-size="24" font-weight="400" fill="#B9B9C2">Full-stack developer. Bots, dashboards, internal tools and hosting.</text>
     </g>
 
     <rect x="0" y="316" width="1280" height="4" fill="#E0001A"/>
